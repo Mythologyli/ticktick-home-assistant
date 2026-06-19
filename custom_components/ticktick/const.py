@@ -1,6 +1,6 @@
 """Constants for the TickTick Integration integration."""
 
-DOMAIN = "dida365"
+DOMAIN = "ticktick"
 
 OAUTH2_AUTHORIZE = "https://dida365.com/oauth/authorize"
 OAUTH2_TOKEN = "https://dida365.com/oauth/token"
